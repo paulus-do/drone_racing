@@ -15,15 +15,15 @@ lsy_drone_racing/control/attitude_MPC_universal.py
 
 Simulation:
 
-<video src="docs/media/simulation-flight.mov" controls width="720"></video>
+<video src="docs/media/simulation-flight.mp4" controls width="720"></video>
 
-[Open simulation flight](docs/media/simulation-flight.mov)
+[Open simulation flight](docs/media/simulation-flight.mp4)
 
 Hardware:
 
-<video src="docs/media/hardware-flight.mov" controls width="720"></video>
+<video src="docs/media/hardware-flight.mp4" controls width="720"></video>
 
-[Open hardware flight](docs/media/hardware-flight.mov)
+[Open hardware flight](docs/media/hardware-flight.mp4)
 
 ## Solution Overview
 
